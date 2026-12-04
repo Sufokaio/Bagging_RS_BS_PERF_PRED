@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Number of scenarios in which the single learner and its ensembles reach the SK best cluster, per learner (of 40 scenarios each). One SK test (MRE) per learner and scenario over the single learner and its three validation-chosen ensembles. Single: Best, the single learner is in the best cluster; Only, it is and no ensemble is. Any ensemble: Best, at least one of the three strategies is in the best cluster; Only, at least one is and the single learner is not. Ties count for both sides. In the best cluster: the strategy (BG, RS or BS) is in the best cluster.}
+\label{tab:rq1_counts}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+Learner & \multicolumn{2}{c}{Single} & \multicolumn{2}{c}{Any ensemble} & \multicolumn{3}{c}{\begin{tabular}[t]{@{}c@{}}In the best\\cluster\end{tabular}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+ & Best & Only & Best & Only & BG & RS & BS \\
+\midrule
+HINNPerf & 32 & 9 & 31 & 8 & 31 & 7 & 3 \\
+RT & 19 & 1 & 39 & 21 & 38 & 7 & 5 \\
+KRR & 28 & 7 & 33 & 12 & 21 & 20 & 15 \\
+SVR & 36 & 11 & 29 & 4 & 13 & 25 & 13 \\
+KNN & 9 & 3 & 37 & 31 & 17 & 30 & 35 \\
+RF & 40 & 18 & 22 & 0 & 21 & 8 & 4 \\
+\bottomrule
+\end{tabular}}
+\end{table}

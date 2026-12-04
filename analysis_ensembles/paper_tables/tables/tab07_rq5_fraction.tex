@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Effect of the feature fraction within each base learner and strategy, with the settings chosen on validation data. Cells report the mean test MRE across the 40 scenarios (mean of the 30 runs per scenario), with the mean SK rank in subscript. One SK test per learner, strategy, dataset and training sample size, comparing only the levels. Bold: the lowest mean SK rank in the row (all tied cells are bold).}
+\label{tab:rq5_fraction}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Model & 25\% & 50\% & 75\% \\
+\midrule
+HINNPerf (RS) & 151.93$_{2.95}$ & 57.76$_{1.95}$ & \textbf{28.17}$_{\mathbf{1.00}}$ \\
+HINNPerf (BS) & 134.41$_{2.90}$ & 56.65$_{1.93}$ & \textbf{31.68}$_{\mathbf{1.00}}$ \\
+RT (RS) & 151.65$_{2.90}$ & 57.60$_{1.90}$ & \textbf{30.19}$_{\mathbf{1.00}}$ \\
+RT (BS) & 134.91$_{2.88}$ & 52.45$_{1.88}$ & \textbf{30.74}$_{\mathbf{1.00}}$ \\
+KRR (RS) & 137.67$_{2.70}$ & 88.34$_{1.73}$ & \textbf{76.96}$_{\mathbf{1.05}}$ \\
+KRR (BS) & 125.57$_{2.60}$ & 92.57$_{1.80}$ & \textbf{79.15}$_{\mathbf{1.00}}$ \\
+SVR (RS) & 62.44$_{2.08}$ & 62.04$_{1.50}$ & \textbf{58.94}$_{\mathbf{1.02}}$ \\
+SVR (BS) & 65.84$_{1.98}$ & 71.99$_{1.52}$ & \textbf{72.60}$_{\mathbf{1.07}}$ \\
+KNN (RS) & 98.47$_{2.35}$ & 67.75$_{1.52}$ & \textbf{72.00}$_{\mathbf{1.12}}$ \\
+KNN (BS) & 84.16$_{2.38}$ & 62.68$_{1.57}$ & \textbf{66.71}$_{\mathbf{1.07}}$ \\
+RF (RS) & 170.96$_{2.90}$ & 80.60$_{1.90}$ & \textbf{47.83}$_{\mathbf{1.00}}$ \\
+RF (BS) & 155.75$_{2.83}$ & 84.13$_{1.90}$ & \textbf{55.10}$_{\mathbf{1.00}}$ \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -8,6 +8,15 @@ venv/
 
 # Results folder
 results/
+results_ensembles/logs/
+results_ensembles/**/_ckpt/
+results_ensembles/**/*_members.npz
+analysis_ensembles/**/*.parquet
+!analysis_ensembles/tables/rq6_diversity_runs.parquet
+!analysis_ensembles/tables/_sk/RQ1-counts.parquet
+!analysis_ensembles/tables/_sk/P-N-faceted.parquet
+!analysis_ensembles/tables/_sk/P-rule-faceted.parquet
+!analysis_ensembles/tables/_sk/P-fraction-faceted.parquet
 
 
 

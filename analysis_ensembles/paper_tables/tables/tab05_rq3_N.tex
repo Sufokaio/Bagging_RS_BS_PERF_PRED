@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Effect of the number of members N within each base learner and strategy, with the settings chosen on validation data. Cells report the mean test MRE across the 40 scenarios (mean of the 30 runs per scenario), with the mean SK rank in subscript. One SK test per learner, strategy, dataset and training sample size, comparing only the levels. Bold: the lowest mean SK rank in the row (all tied cells are bold).}
+\label{tab:rq3_N}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+Model & N=5 & N=10 \\
+\midrule
+HINNPerf (BG) & 24.93$_{1.35}$ & \textbf{23.27}$_{\mathbf{1.00}}$ \\
+HINNPerf (RS) & 33.45$_{1.20}$ & \textbf{27.54}$_{\mathbf{1.00}}$ \\
+HINNPerf (BS) & 40.89$_{1.40}$ & \textbf{33.09}$_{\mathbf{1.00}}$ \\
+RT (BG) & 27.40$_{1.38}$ & \textbf{23.95}$_{\mathbf{1.00}}$ \\
+RT (RS) & 36.74$_{1.23}$ & \textbf{29.79}$_{\mathbf{1.00}}$ \\
+RT (BS) & 37.49$_{1.45}$ & \textbf{29.46}$_{\mathbf{1.00}}$ \\
+KRR (BG) & 83.40$_{1.20}$ & \textbf{80.47}$_{\mathbf{1.00}}$ \\
+KRR (RS) & 89.24$_{1.35}$ & \textbf{75.07}$_{\mathbf{1.00}}$ \\
+KRR (BS) & 94.03$_{1.48}$ & \textbf{80.57}$_{\mathbf{1.00}}$ \\
+SVR (BG) & 72.59$_{1.10}$ & \textbf{71.37}$_{\mathbf{1.00}}$ \\
+SVR (RS) & \textbf{55.50}$_{\mathbf{1.00}}$ & \textbf{54.18}$_{\mathbf{1.00}}$ \\
+SVR (BS) & 63.96$_{1.05}$ & \textbf{60.00}$_{\mathbf{1.00}}$ \\
+KNN (BG) & 81.27$_{1.27}$ & \textbf{77.46}$_{\mathbf{1.00}}$ \\
+KNN (RS) & 69.68$_{1.23}$ & \textbf{63.30}$_{\mathbf{1.00}}$ \\
+KNN (BS) & 68.65$_{1.55}$ & \textbf{57.34}$_{\mathbf{1.00}}$ \\
+RF (BG) & 44.93$_{1.07}$ & \textbf{43.33}$_{\mathbf{1.00}}$ \\
+RF (RS) & 53.33$_{1.05}$ & \textbf{47.26}$_{\mathbf{1.00}}$ \\
+RF (BS) & 60.61$_{1.05}$ & \textbf{53.60}$_{\mathbf{1.00}}$ \\
+\bottomrule
+\end{tabular}}
+\end{table}

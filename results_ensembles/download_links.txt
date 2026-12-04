@@ -1,0 +1,17 @@
+DOI: https://doi.org/10.5281/zenodo.24834809
+
+Apache: https://zenodo.org/records/24834809/files/results_ensembles_apache.zip?download=1
+
+BDBC: https://zenodo.org/records/24834809/files/results_ensembles_bdbc.zip?download=1
+
+DUNE: https://zenodo.org/records/24834809/files/results_ensembles_dune.zip?download=1
+
+HIPACC: https://zenodo.org/records/24834809/files/results_ensembles_hipacc.zip?download=1
+
+HSMGP: https://zenodo.org/records/24834809/files/results_ensembles_hsmgp.zip?download=1
+
+KANZI: https://zenodo.org/records/24834809/files/results_ensembles_kanzi.zip?download=1
+
+LRZIP: https://zenodo.org/records/24834809/files/results_ensembles_lrzip.zip?download=1
+
+X264: https://zenodo.org/records/24834809/files/results_ensembles_x264.zip?download=1

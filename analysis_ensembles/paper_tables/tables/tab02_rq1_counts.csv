@@ -1,0 +1,7 @@
+Learner,Single best,Single only,Any ensemble best,Any ensemble only,BG,RS,BS
+HINNPerf,32,9,31,8,31,7,3
+RT,19,1,39,21,38,7,5
+KRR,28,7,33,12,21,20,15
+SVR,36,11,29,4,13,25,13
+KNN,9,3,37,31,17,30,35
+RF,40,18,22,0,21,8,4

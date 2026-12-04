@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Effect of the combination rule within each base learner and strategy, with the settings chosen on validation data. Cells report the mean test MRE across the 40 scenarios (mean of the 30 runs per scenario), with the mean SK rank in subscript. One SK test per learner, strategy, dataset and training sample size, comparing only the levels. Bold: the lowest mean SK rank in the row (all tied cells are bold).}
+\label{tab:rq4_rule}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Model & Mean & Median & Trimmed \\
+\midrule
+HINNPerf (BG) & 29.54$_{1.70}$ & \textbf{23.31}$_{\mathbf{1.00}}$ & 26.05$_{1.12}$ \\
+HINNPerf (RS) & 64.51$_{2.35}$ & \textbf{28.94}$_{\mathbf{1.00}}$ & 39.17$_{1.62}$ \\
+HINNPerf (BS) & 75.13$_{2.52}$ & \textbf{33.12}$_{\mathbf{1.00}}$ & 48.25$_{1.75}$ \\
+RT (BG) & 37.42$_{1.85}$ & \textbf{24.90}$_{\mathbf{1.10}}$ & 29.40$_{1.32}$ \\
+RT (RS) & 63.90$_{2.25}$ & \textbf{32.04}$_{\mathbf{1.00}}$ & 41.62$_{1.57}$ \\
+RT (BS) & 79.01$_{2.50}$ & \textbf{30.90}$_{\mathbf{1.00}}$ & 46.87$_{1.70}$ \\
+KRR (BG) & 82.38$_{1.12}$ & \textbf{80.77}$_{\mathbf{1.00}}$ & 81.25$_{1.02}$ \\
+KRR (RS) & 108.88$_{1.98}$ & \textbf{75.24}$_{\mathbf{1.00}}$ & 94.34$_{1.57}$ \\
+KRR (BS) & 106.51$_{2.08}$ & \textbf{80.62}$_{\mathbf{1.00}}$ & 92.96$_{1.57}$ \\
+SVR (BG) & 73.49$_{1.10}$ & \textbf{71.80}$_{\mathbf{1.00}}$ & \textbf{72.25}$_{\mathbf{1.00}}$ \\
+SVR (RS) & 64.36$_{1.38}$ & \textbf{54.88}$_{\mathbf{1.00}}$ & 58.05$_{1.27}$ \\
+SVR (BS) & 78.38$_{1.45}$ & \textbf{60.41}$_{\mathbf{1.00}}$ & 68.33$_{1.25}$ \\
+KNN (BG) & 93.13$_{1.45}$ & \textbf{78.76}$_{\mathbf{1.07}}$ & 83.66$_{1.12}$ \\
+KNN (RS) & 102.62$_{2.17}$ & \textbf{63.42}$_{\mathbf{1.00}}$ & 81.42$_{1.57}$ \\
+KNN (BS) & 113.21$_{2.48}$ & \textbf{57.34}$_{\mathbf{1.00}}$ & 82.36$_{1.75}$ \\
+RF (BG) & 51.82$_{1.48}$ & \textbf{44.22}$_{\mathbf{1.00}}$ & 46.64$_{1.07}$ \\
+RF (RS) & 76.24$_{2.02}$ & \textbf{47.83}$_{\mathbf{1.00}}$ & 58.15$_{1.45}$ \\
+RF (BS) & 92.24$_{2.20}$ & \textbf{55.24}$_{\mathbf{1.00}}$ & 69.21$_{1.52}$ \\
+\bottomrule
+\end{tabular}}
+\end{table}

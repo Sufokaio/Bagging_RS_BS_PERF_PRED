@@ -1,0 +1,9 @@
+System,Single best,Single only,Any ensemble best,Any ensemble only,BG,RS,BS
+APACHE,23,3,27,7,21,20,12
+BDBC,18,3,27,12,15,21,15
+KANZI,22,4,26,8,14,18,13
+X264,25,15,15,5,10,11,7
+HIPACC,19,8,22,11,18,4,5
+HSMGP,23,12,18,7,18,1,1
+DUNE,17,0,30,13,29,6,7
+LRZIP,17,4,26,13,16,16,15

@@ -1,0 +1,62 @@
+{
+  "SVR": {
+    "model": "SVR",
+    "model__C": 100,
+    "model__epsilon": 1,
+    "model__gamma": "auto",
+    "model__kernel": "rbf",
+    "scaler": "StandardScaler"
+  },
+  "RT": {
+    "model": "DecisionTreeRegressor",
+    "model__criterion": "squared_error",
+    "model__max_depth": 3,
+    "model__max_features": "log2",
+    "model__min_samples_leaf": 2,
+    "scaler": "StandardScaler"
+  },
+  "KRR": {
+    "model": "KernelRidge",
+    "model__alpha": 0.001,
+    "model__coef0": 4,
+    "model__degree": 4,
+    "model__gamma": 0.1,
+    "model__kernel": "polynomial",
+    "scaler": "StandardScaler"
+  },
+  "KNN": {
+    "model": "KNeighborsRegressor",
+    "model__algorithm": "kd_tree",
+    "model__n_neighbors": 3,
+    "model__weights": "distance",
+    "scaler": "StandardScaler"
+  },
+  "HINNPerf": {
+    "input_dim": 8,
+    "num_neuron": 128,
+    "num_block": 3,
+    "num_layer_pb": 4,
+    "lamda": 0.1,
+    "linear": false,
+    "gnorm": true,
+    "lr": 0.001,
+    "decay": null,
+    "verbose": false
+  },
+  "RF": {
+    "model": "RandomForestRegressor",
+    "model__criterion": "squared_error",
+    "model__max_depth": 3,
+    "model__max_features": null,
+    "model__min_samples_leaf": 2,
+    "model__n_estimators": 100,
+    "scaler": "StandardScaler"
+  },
+  "DeepPerf": {
+    "lambda": 2.592943797404667,
+    "lr": 0.01,
+    "num_input": 8,
+    "num_layer": 12,
+    "num_neuron": 128
+  }
+}

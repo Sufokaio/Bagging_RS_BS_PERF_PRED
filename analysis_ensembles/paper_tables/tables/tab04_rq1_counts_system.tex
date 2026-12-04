@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Same columns and SK tests as Table~\ref{tab:rq1_counts}, per system (of 30 scenarios each: 6 learners $\times$ 5 sizes). One SK test (MRE) per learner and scenario over the single learner and its three validation-chosen ensembles. Single: Best, the single learner is in the best cluster; Only, it is and no ensemble is. Any ensemble: Best, at least one of the three strategies is in the best cluster; Only, at least one is and the single learner is not. Ties count for both sides. In the best cluster: the strategy (BG, RS or BS) is in the best cluster.}
+\label{tab:rq1_counts_system}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+System & \multicolumn{2}{c}{Single} & \multicolumn{2}{c}{Any ensemble} & \multicolumn{3}{c}{\begin{tabular}[t]{@{}c@{}}In the best\\cluster\end{tabular}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+ & Best & Only & Best & Only & BG & RS & BS \\
+\midrule
+APACHE & 23 & 3 & 27 & 7 & 21 & 20 & 12 \\
+BDBC & 18 & 3 & 27 & 12 & 15 & 21 & 15 \\
+KANZI & 22 & 4 & 26 & 8 & 14 & 18 & 13 \\
+X264 & 25 & 15 & 15 & 5 & 10 & 11 & 7 \\
+HIPACC & 19 & 8 & 22 & 11 & 18 & 4 & 5 \\
+HSMGP & 23 & 12 & 18 & 7 & 18 & 1 & 1 \\
+DUNE & 17 & 0 & 30 & 13 & 29 & 6 & 7 \\
+LRZIP & 17 & 4 & 26 & 13 & 16 & 16 & 15 \\
+\bottomrule
+\end{tabular}}
+\end{table}
